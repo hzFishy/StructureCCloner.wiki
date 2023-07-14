@@ -1,1 +1,1 @@
-If you need help or want to report a bug please create a new issue in the repository
+If you need help or want to report a bug or ask for a feature please create a new issue in the repository
