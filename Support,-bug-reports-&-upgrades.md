@@ -1,1 +1,6 @@
-If you need help or want to report a bug or ask for a feature please create a new issue in the repository with the appropriate tag
+If you:
+- need help
+- want to report a bug
+- ask for a feature
+
+Please create a new issue in the repository with the appropriate tag [here](https://github.com/hzFishy/StructureCCloner/issues)
