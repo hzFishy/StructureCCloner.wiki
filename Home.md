@@ -5,5 +5,5 @@ Welcome to the StructureCCloner wiki!
 
 ## Starting pages
 [About](About) - 
-[Support(Support) - 
+[Support](Support) - 
 [Starting](Starting)
