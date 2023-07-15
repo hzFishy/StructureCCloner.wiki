@@ -1,10 +1,10 @@
 # Full guide Coming soon
 
 
-## Before starting notes
-The program is meant to be used with a turtle *([or multiples when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
+## Before starting
+The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
 
-The player has to be close to the turtle since the program stops if the chunk is unloaded. [Resuming tasks after program reboot if it got shut down while running is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)
+The player has to be close to the turtle since the program stops if the chunk is unloaded. Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)
 
 For each turtle the user has to give:
 - the current position of the turtle
@@ -16,3 +16,9 @@ For each scan or build the user has to give:
 [When implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329687) the player will be able to give data like `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data over time.
 
 **Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own coordinates and facing direction.
+
+The format of the saved scan is similar to the following example:
+```lua
+-- placeholder
+```
+> The scan results is devided per chunks, each chunks are splited into layers *(y axis, height)*
