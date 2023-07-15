@@ -6,5 +6,5 @@ Welcome to the __StructureCCloner__ wiki!
 
 # Starting pages
 > - [About](About)
-> - [Starting](Starting)
+> - [Guide](Guide)
 > - [Support, bug reports & upgrades](Support,-bug-reports-&-upgrades)
