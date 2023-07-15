@@ -10,6 +10,7 @@ For each scan or build the player has to enter:
 - the current position of the turtle
 - the facing direction of the turtle
 - the 2 points (bottom left & top right) representing the 3D zone.
+
 When implemented the player will be able to enter `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data.
 
-**Unexpected behaviour is expected if the inputs are wrong**
+**Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own coordinates and facing direction.
