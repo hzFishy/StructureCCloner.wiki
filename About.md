@@ -1,9 +1,15 @@
 # Short description
 __StructureCCloner__ is a simple way to `clone` a 3D zone and `rebuild` it _anywhere_ using the Minecraft `ComputerCraft:Tweaked` mod.
 
-# Details
+# Extra information
 It is meant to be used with a turtle (or multiples when implemented).
 
 The player has to be close to the turtle since the program stops if the chunk is unloaded.
 
-The player has to give the turtle its current position and facing direction, as well as the 2 points (bottom left & top right) representing the 3D zone.
+For each scan or build the player has to enter:
+- the current position of the turtle
+- the facing direction of the turtle
+- the 2 points (bottom left & top right) representing the 3D zone.
+When implemented the player will be able to enter `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data.
+
+**Unexpected behaviour is expected if the inputs are wrong**
