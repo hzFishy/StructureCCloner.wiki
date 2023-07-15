@@ -3,7 +3,7 @@
 __StructureCCloner__ is a simple way to `clone` a 3D zone and `rebuild` it _anywhere_ using the Minecraft `ComputerCraft:Tweaked` mod.
 
 # Extra information
-It is meant to be used with a turtle (or multiples when implemented).
+It is meant to be used with a turtle *([or multiples when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
 
 The player has to be close to the turtle since the program stops if the chunk is unloaded.
 
