@@ -9,7 +9,7 @@ The player has to be close to the turtle since the program stops if the chunk is
 For each scan or build the player has to enter:
 - the current position of the turtle
 - the facing direction of the turtle
-- the 2 points (bottom left & top right) representing the 3D zone.
+- the 2 points (bottom left & top right) representing the 3D zone ||same as World edit||.
 
 When implemented the player will be able to enter `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data.
 
