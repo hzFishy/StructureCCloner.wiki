@@ -2,8 +2,9 @@
 
 ---
 
-## Before starting
+# Before starting
 
+## Turtle usage
 The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
 
 ---
@@ -12,7 +13,7 @@ The player has to be close to the turtle since the program stops if the chunk is
 *Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)*
 
 ---
-
+## User inputs
 For each turtle the user has to give:
 - the current position of the turtle
 - the facing direction of the turtle
@@ -26,9 +27,36 @@ For each scan or build the user has to give:
 coordinates and facing direction.
 
 ---
-
-The format of the saved scan is similar to the following example:
+## Scan file format
+**The scan result file has the following architecture:**
+### File architecture
 ```lua
--- placeholder
+{
+  "chunks": {
+    "1": {
+      "priority": 1,
+      "layers": {
+        "1": {
+          {"data", "data", "data", ..., "data"},
+          {"data", "data", "data", ..., "data"},
+          ...
+          {"data", "data", "data", ..., "data"}
+        ],
+        "2": {
+          {"data", "data", "data", ..., "data"},
+          {"data", "data", "data", ..., "data"},
+          ...
+        },
+        ...
+      }
+    },
+    "2": {
+      ...
+    },
+    ...
+  }
+}
+
 ```
-> The scan results is devided per chunks, each chunks are splited into layers *(y axis, height)*
+### Global explanation
+The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*, each chunk is splited into layers *(y-axis = height)*, each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis. The elements inside the inner list represents the blocks *here, `"data"`.
