@@ -20,7 +20,7 @@ For each turtle the user has to give:
 For each scan or build the user has to give:
 - the 2 points (bottom left & top right) representing the 3D zone *(same as `World Edit` `pos1` and `pos2`)*.
 
-*[When implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329687) the player will be able to give data like `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data over time.*
+*[When implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329687) the player will be able to enter data like `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data over time.*
 
 **Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own 
 coordinates and facing direction.
