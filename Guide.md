@@ -4,12 +4,12 @@
 
 # Before starting
 ## Modes
-StructureCCloner contains multiple modes:
+`StructureCCloner` contains multiple modes:
 
 | Name | Details |
 | --- | --- |
-| Scan | xxx  |
-| Build | yyy |
+| Scan | Scan a given 3D zone and outputs a `file` |
+| Build | Builds the 3D zone from a `scan file output` |
 
 ## Turtle usage
 The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
