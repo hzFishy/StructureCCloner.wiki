@@ -113,13 +113,7 @@ Here the `outer list` is
 ```
 Here the `inner list` is
 ```lua
-{
-   "data",
-   "data",
-   "data",
-   ...,
-   "data"
-}
+{"data", "data", "data", ...,"data"}
 ```
 
 ---
