@@ -1,6 +1,6 @@
-## Scan file format
+# Scan file format
 Information about how **StructureCCloner** stores the scan data. 
-### File architecture
+## File architecture
 The scan file result has the following architecture
 ```lua
 {
@@ -30,7 +30,7 @@ The scan file result has the following architecture
 }
 
 ```
-### Global explanation
+## Global explanation
 The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*.
 Each chunk is split into layers *(y-axis = height)*.
 
@@ -38,7 +38,7 @@ Each layer contains a list of list, the outer list represents the x-axis, and th
 
 The elements inside the inner list represents the blocks, here `"data"`.
 
-### Detailed explanation
+## Detailed explanation
 `Chunks`
 > All scans are split into chunks, the amount of chunks depends of the size of the 3D Zone
 
