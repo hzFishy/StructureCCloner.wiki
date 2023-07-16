@@ -47,13 +47,13 @@ coordinates and facing direction.
 
 ---
 
-# Specific information for each mode
+## Specific information for each mode
 - [Scan](Scan) mode
 - [Build](Build) mode
 
 ---
 
-# Required actions & knowledge for each mode
+## Required actions & knowledge for each mode
 What is required before:
 - [scanning](Scan#required-before-scanning)
 - [building](Build#required-before-building)
@@ -64,3 +64,4 @@ What is required before:
 
 ---
 
+## [Dependencies](Dependencies)
