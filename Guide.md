@@ -61,7 +61,7 @@ The scan file result has the following architecture
 ```
 ### Global explanation
 The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*.
-Each chunk is split into layers *(y-axis = height)*
+Each chunk is split into layers *(y-axis = height)*.
 Each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis.
 The elements inside the inner list represents the blocks *here, `"data"`.
 
