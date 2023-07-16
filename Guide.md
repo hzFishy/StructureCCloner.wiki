@@ -36,6 +36,6 @@ For each scan or build the user has to give:
 coordinates and facing direction.
 
 ---
-
+Specific information for [scanning](Scanning) or [building](Building)
 
 ---
