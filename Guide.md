@@ -37,12 +37,13 @@ coordinates and facing direction.
 
 ---
 
-Specific information for [scanning](Scanning) or [building](Building)
+# Modes specific information
+- [Scan](Scan) mode
+- [Build](Build) mode
 
 ---
 # Required
 
-What is required before
-[scanning](Scanning#required-before-scanning)
- or 
-[building](Building#required-before-building)
+What is required before:
+- [scanning](Scan#required-before-scanning)
+- [building](Build#required-before-building)
