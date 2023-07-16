@@ -28,8 +28,9 @@ coordinates and facing direction.
 
 ---
 ## Scan file format
-**The scan result file has the following architecture:**
+Information about how **StructureCCloner** stores the scan data. 
 ### File architecture
+The scan file result has the following architecture
 ```lua
 {
   "chunks": {
@@ -60,3 +61,16 @@ coordinates and facing direction.
 ```
 ### Global explanation
 The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*, each chunk is splited into layers *(y-axis = height)*, each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis. The elements inside the inner list represents the blocks *here, `"data"`.
+
+### Detailed explanation
+`Chunks`
+> All scans are split into chunks, the amount of chunks depends of the size of the 3D Zone
+
+`Id`
+> Inside the `chunks` list there is the `id`s of the chunks
+
+`Priority`
+Layers
+Id
+Outer list
+Inner list
