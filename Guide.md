@@ -100,7 +100,7 @@ Before building the user can choose to use the priority to control in what order
 
 `Inside each layers`
 > Inside each layers there is a list of list, the `outer list` represents the x-axis, and the `inner list` represents the z-axis.  
-The elements inside the `inner list` represents the blocks.
+The elements inside the `inner list` represents the blocks id.
 
 Here the `outer list` is
 ```lua
