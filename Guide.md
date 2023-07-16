@@ -73,25 +73,29 @@ Each chunk is split into layers *(y-axis = height)*.
 
 Each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis.
 
-The elements inside the inner list represents the blocks *here, `"data"`.
+The elements inside the inner list represents the blocks, here `"data"`.
 
 ### Detailed explanation
 `Chunks`
 > All scans are split into chunks, the amount of chunks depends of the size of the 3D Zone
+
 > Here `"chunks"`
 
 `Chunk Id`
 > Inside the `chunks` list there is the `ids` of the chunks
-> Here `"1"`
+
+> Here `"1","2",...`
 
 `Chunk Priority`
 > By default the priority is the same as the chunk id.
 The user can change it by editing the file.
 Before building the user can choose to use the priority to control in what order the turtle has to build the chunks
+
 > Here `"priority" : 1`
 
 `Layers`
 > It contains a list of dictionaries of `layer ids` *(here `"1","2"2,...`)*, each layer represents a y-level (height).
+
 > Here `"layers"`
 
 `Inside each layers`
