@@ -10,6 +10,7 @@
 | --- | --- |
 | Scan | Scan a given 3D zone and outputs a `file` |
 | Build | Builds the 3D zone from a `scan file output` |
+
 More information for each modes [here](#specific-information-for-each-mode).
 
 
