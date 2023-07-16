@@ -10,6 +10,8 @@
 | --- | --- |
 | Scan | Scan a given 3D zone and outputs a `file` |
 | Build | Builds the 3D zone from a `scan file output` |
+More information for each modes [here](#specific-information-for-each-mode).
+
 
 ## Turtle usage
 The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
