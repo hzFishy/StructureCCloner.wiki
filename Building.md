@@ -1,1 +1,1 @@
-Coming soon
+# Required before building
