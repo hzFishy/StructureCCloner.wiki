@@ -1,3 +1,8 @@
+# Required before scanning
+
+
+---
+
 # Scan file format
 Information about how **StructureCCloner** stores the scan data. 
 ## File architecture
