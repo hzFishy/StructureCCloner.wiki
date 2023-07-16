@@ -36,7 +36,13 @@ For each scan or build the user has to give:
 coordinates and facing direction.
 
 ---
+
 Specific information for [scanning](Scanning) or [building](Building)
 
-What is required before [Scanning](https://github.com/hzFishy/StructureCCloner/wiki/Scanning#required-before-scanning) or [building] (https://github.com/hzFishy/StructureCCloner/wiki/Building#required-before-building)
+
+What is required before
+[scanning](Scanning#required-before-scanning)
+ or 
+[building](Building#required-before-building)
+
 ---
