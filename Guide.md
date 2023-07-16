@@ -49,7 +49,15 @@ coordinates and facing direction.
 - [Build](Build) mode
 
 ---
+
 # Required actions & knowledge for each mode
 What is required before:
 - [scanning](Scan#required-before-scanning)
 - [building](Build#required-before-building)
+
+---
+## Config file
+[Here](Config) you can find information on how to use the `config` file.
+
+---
+
