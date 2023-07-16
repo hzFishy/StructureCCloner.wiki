@@ -8,7 +8,7 @@
 The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
 
 ---
-
+## Range of action
 The player has to be close to the turtle since the program stops if the chunk is unloaded.
 *Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)*
 
