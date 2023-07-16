@@ -44,13 +44,12 @@ coordinates and facing direction.
 
 ---
 
-# Modes specific information
+# Specific information for each mode
 - [Scan](Scan) mode
 - [Build](Build) mode
 
 ---
-# Required
-
+# Required actions & knowledge for each mode
 What is required before:
 - [scanning](Scan#required-before-scanning)
 - [building](Build#required-before-building)
