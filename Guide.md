@@ -39,10 +39,10 @@ coordinates and facing direction.
 
 Specific information for [scanning](Scanning) or [building](Building)
 
+---
+# Required
 
 What is required before
 [scanning](Scanning#required-before-scanning)
  or 
 [building](Building#required-before-building)
-
----
