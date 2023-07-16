@@ -8,4 +8,4 @@ Welcome to the __StructureCCloner__ wiki!
 > - [About](About)
 > - [Guide](Guide)
 > - [Support, bug reports & upgrades](Support,-bug-reports-&-feature-requests)
-> - [[Dependencies](Dependencies)
+> - [Dependencies](Dependencies)
