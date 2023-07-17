@@ -29,18 +29,18 @@ The max distance before unloading a chunk depends of your settings if in singlep
 ---
 ## User inputs
 For each turtle the user has to give:
-- the current position of the turtle
-- the facing direction of the turtle
+- the position of the turtle *(`x,y,z` coordinates)*
+- the facing direction of the turtle *(`x,-x,z,-z`)*
 
 For each scan or build the user has to give:
-- the 2 points (bottom left & top right) representing the 3D zone *(same as `World Edit` `pos1` and `pos2`)*
+- the 2 coordinates points (bottom left & top right) representing the 3D zone *(same as `World Edit` `pos1` and `pos2`)*
 <details> 
   <summary>Illustration</summary>
 
 ![World Edit pos2 pos2 illustration](https://github.com/hzFishy/StructureCCloner/blob/3af16b8b790dd9166c05cf1520640e00d3b50b95/_wiki/assets/WE_2points3DZone.png)
 </details>
 
-*[When implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329687) the player will be able to enter data like `the current position and the facing direction of the turtle` in the config file to avoid re-entering the same data over time.*
+*[When implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329687) the player will be able to enter data like `the position and the facing direction of the turtle` in the [`config file`](Config) to avoid re-entering the same data over time.*
 
 **Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own 
 coordinates and facing direction.
