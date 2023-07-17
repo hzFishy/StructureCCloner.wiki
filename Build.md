@@ -1,7 +1,7 @@
 # Required before building
 ## Fuel
 
-The turtle needs fuel to perform actions *(such as move & rotate).
+The turtle needs fuel to perform actions *(such as move & rotate)*.
 
 [See fuel slots](#fuel-slots)
 
