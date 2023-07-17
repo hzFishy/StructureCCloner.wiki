@@ -22,7 +22,7 @@ The program is meant to be used with a turtle *(or multiples [when implemented](
 ## Range of action
 The player has to be close to the turtle since the turtle stops all program execution if the chunk where the turtle is is unloaded.
 
-The max distance before unloading the chunk depends of your settings if in singleplayer or the server settings if in multiplayer.
+The max distance before unloading a chunk depends of your settings if in singleplayer or the server settings if in multiplayer.
 
 *Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)*
 
