@@ -64,4 +64,5 @@ What is required before:
 
 ---
 
-## [Dependencies](Dependencies)
+## Dependencies
+[Here](Dependencies) you can find extra information concerning what external libraries **StructureCCloner** uses.
