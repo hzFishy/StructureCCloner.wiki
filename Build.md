@@ -1,11 +1,16 @@
 # Required before building
 ## Fuel
+
 The turtle needs fuel to perform actions *(such as move & rotate).
+
 [See fuel slots](#fuel-slots)
 
 ## Building blocks source
+
 The turtle needs to know where to get the needed building blocks.
+
 [See building ressources](#building-ressources)
+
 ---
 
 # Options
@@ -18,7 +23,7 @@ The turtle needs to know where to get the needed building blocks.
 *All slots that aren't defined as `fuel slots` are considerate as `building blocks slots`.*
 
 ## Building ressources
-*In the config file you can add in a list all the chest's locations where the needed building blocks are*
+*In the [`config file`](Config#Build) you can add in a list all the chest's locations where the needed building blocks are*
 
 ## Ignore blocks
 *the user will be able to specify if any blocks in the `scan file` should be ignored.*
