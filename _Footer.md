@@ -1,5 +1,8 @@
 
 ---
+```json
+The wiki is in construction, things can change
+```
 # Main pages
 - [Home](Home)
 - [About](About)
