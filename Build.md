@@ -14,7 +14,7 @@ By default in build mode the `fuel slots` are defined in the [`config file`](Con
 ## Chunk `priority`
 *Use chunk [`priority`](Scan#detailed-explanation)*
 ## Submode `override`
-*[See submode `override`](#Override)*
+*[See submode `override`](#override)*
 
 ---
 
