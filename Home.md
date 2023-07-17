@@ -1,3 +1,8 @@
+```json
+The wiki is in construction, things can change
+```
+
+
 # Welcome
 Welcome to the __StructureCCloner__ wiki!
 ![Logo image](https://github.com/hzFishy/StructureCCloner/blob/main/_wiki/assets/Logo.PNG)
