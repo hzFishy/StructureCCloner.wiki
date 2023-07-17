@@ -10,6 +10,7 @@ Information about how **StructureCCloner** stores the scan data.
 The scan file result has the following architecture
 ```lua
 {
+  "signature": xxxxxxxxx,
   "chunks": {
     "1": {
       "priority": 1,
