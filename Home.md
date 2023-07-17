@@ -6,7 +6,7 @@ things can miss, change or be incorrect
 
 # Welcome
 Welcome to the __StructureCCloner__ wiki!
-![Logo image](https://github.com/hzFishy/StructureCCloner/blob/main/_wiki/assets/Logo.PNG)
+![Logo image](https://github.com/hzFishy/StructureCCloner/blob/main/_wiki/assets/Logo.png)
 
 >__StructureCCloner__ is a simple way to `clone` a 3D zone and `rebuild` it _anywhere_ using the Minecraft `ComputerCraft:Tweaked` mod
 
