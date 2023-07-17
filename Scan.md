@@ -46,6 +46,11 @@ Each layer contains a list of list, the outer list represents the x-axis, and th
 The elements inside the inner list represents the blocks, here `"data"`.
 
 ## Detailed explanation
+`Signature`
+> All scans are signed for security purposes
+
+> Here `"signature"`
+
 `Chunks`
 > All scans are split into chunks, the amount of chunks depends of the size of the 3D Zone
 
