@@ -47,7 +47,7 @@ The elements inside the inner list represents the blocks, here `"data"`.
 
 ## Detailed explanation
 `Signature`
-> All scans are signed for security purposes
+> All scans are signed for security purposes, if the signature is invalid the program will not use it *(e.g: Build mode)*
 
 > Here `"signature"`
 
