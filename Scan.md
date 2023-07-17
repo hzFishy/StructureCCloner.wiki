@@ -19,18 +19,18 @@ Information about how **StructureCCloner** stores the scan data.
 The scan file result has the following architecture
 ```lua
 {
-  "signature": xxxxxxxxx,
-  "chunks": {
-    "1": {
-      "priority": 1,
-      "layers": {
-        "1": {
+  "signature" = xxxxxxxxx,
+  "chunks" = {
+    ["1"] = {
+      "priority" = 1,
+      "layers" = {
+        ["1"] = {
           {"data", "data", "data", ..., "data"},
           {"data", "data", "data", ..., "data"},
           ...
           {"data", "data", "data", ..., "data"}
         },
-        "2": {
+        ["2"] = {
           {"data", "data", "data", ..., "data"},
           {"data", "data", "data", ..., "data"},
           ...
@@ -38,14 +38,15 @@ The scan file result has the following architecture
         ...
       }
     },
-    "2": {
+    ["2"] = {
       ...
     },
     ...
   }
 }
-
 ```
+> The scan result is saved as a lua object (list) for better performance, this is why you can see *"weird"* stuff like `[ "1" ]` or `=` instead of `:`
+
 ## Global explanation
 The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*.
 Each chunk is split into layers *(y-axis = height)*.
@@ -68,7 +69,7 @@ The elements inside the inner list represents the blocks, here `"data"`.
 `Chunk Id`
 > Inside the `chunks` list there is the `ids` of the chunks
 
-> Here `"1","2",...`
+> Here `["1"],["2"],...`
 
 `Chunk Priority`
 > By default the priority is the same as the chunk id.
@@ -78,7 +79,7 @@ Before building the user can choose to use the priority to control in what order
 > Here `"priority" : 1`
 
 `Layers`
-> It contains a list of dictionaries of `layer ids` *(here `"1","2"2,...`)*, each layer represents a y-level (height).
+> It contains a list of dictionaries of `layer ids` *(here `["1"],["2"],...`)*, each layer represents a y-level (height).
 
 > Here `"layers"`
 
