@@ -1,5 +1,6 @@
 ```json
-The wiki is under construction, things can change
+The wiki is under construction,
+things can miss, change or be incorrect
 ```
 
 
