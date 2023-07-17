@@ -5,6 +5,7 @@ By default in scan mode all the slots of the turtle is a "fuel slot", meaning th
 ---
 
 # Submodes
+*[The following isn't implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33328824)*
 ## Scanning methods
 | Hollow | Full Keep | Full |
 | --- | --- | --- |
