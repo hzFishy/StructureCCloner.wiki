@@ -4,6 +4,14 @@ By default in scan mode all the slots of the turtle is a "fuel slot", meaning th
 
 ---
 
+# Submodes
+## Hollow and Full
+| Hollow | Full |
+| --- | --- |
+| Default, doesn't get blocks behind others | Destroy and replace blocks to scan ALL blocks|
+
+---
+
 # Scan file format
 Information about how **StructureCCloner** stores the scan data. 
 ## File architecture
