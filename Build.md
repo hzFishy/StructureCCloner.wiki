@@ -24,6 +24,6 @@ By default in build mode the `fuel slots` are defined in the [`config file`](Con
 
 # Submodes
 ## Override
-*[The following isn't implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329007)
+*[The following isn't implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329007)*
 
-If enable the turtle will destroy any not empty block where a block has to be placed.*
+*If enable the turtle will destroy any not empty block where a block has to be placed.*
