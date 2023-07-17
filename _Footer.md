@@ -9,6 +9,6 @@
 - [Scan](Scan)
 - [Build](Build)
 ## Customization
-- [Config](Config)
+- [Config file](Config)
 ## Extra
 - [Dependencies](Dependencies)
