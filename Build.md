@@ -11,6 +11,7 @@ By default in build mode the `fuel slots` are defined in the [`config file`](Con
 
 ## Ignore blocks
 *the user will be able to specify if any blocks in the `scan file` should be ignored.
+
 By default the `air` block is in the list.*
 
 ## Chunk `priority`
