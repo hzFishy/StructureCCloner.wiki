@@ -6,9 +6,9 @@ By default in scan mode all the slots of the turtle is a "fuel slot", meaning th
 
 # Submodes
 ## Scanning methods
-| Hollow | Full |
-| --- | --- |
-| Default, doesn't get blocks behind others | Destroy and replace blocks to scan ALL blocks|
+| Hollow | Full Keep | Full |
+| --- | --- | --- |
+| Default, doesn't get blocks behind others | Destroy and replace blocks to scan ALL blocks | Destroy all blocks |
 
 ---
 
