@@ -4,7 +4,7 @@
 
 # Before starting
 ## Modes
-`StructureCCloner` contains multiple modes:
+`StructureCCloner` contains multiple modes, each one has submodes for further customization
 
 | Name | Details |
 | --- | --- |
