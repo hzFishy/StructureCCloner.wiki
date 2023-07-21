@@ -17,13 +17,15 @@ By default in scan mode all the slots of the turtle is a `fuel slot`, meaning th
 Information about how **StructureCCloner** stores the scan data. 
 ## File architecture
 The scan file result has the following architecture
+<details> 
+  <summary>Example</summary>
+
 ```lua
 {
-  "signature" = xxxxxxxxx,
-  "chunks" = {
+  chunks = {
     ["1"] = {
-      "priority" = 1,
-      "layers" = {
+      order = 1,
+      layers = {
         ["1"] = {
           {"data", "data", "data", ..., "data"},
           {"data", "data", "data", ..., "data"},
@@ -45,7 +47,62 @@ The scan file result has the following architecture
   }
 }
 ```
-> The scan result is saved as a lua object (list) for better performance, this is why you can see *"weird"* stuff like `[ "1" ]` or `=` instead of `:`
+</details>
+<details> 
+  <summary>Real example</summary>
+
+```lua
+{
+  chunks = {
+    [ "1" ] = {
+      order = 1,
+      layers = {
+        [ "1" ] = {
+          {
+            "minecraft:yellow_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:air",
+            "minecraft:air",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:blue_wool",
+            "minecraft:yellow_wool",
+          },
+          {
+            "minecraft:yellow_wool",
+            "minecraft:air",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:air",
+            "minecraft:air",
+            "minecraft:air",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:grass_block",
+            "minecraft:yellow_wool",
+          },
+        },
+      },
+    },
+  },
+}
+```
+</details>
+
+> The scan result is saved as a lua object (list) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:`
 
 ## Global explanation
 The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*.
@@ -56,32 +113,27 @@ Each layer contains a list of list, the outer list represents the x-axis, and th
 The elements inside the inner list represents the blocks, here `"data"`.
 
 ## Detailed explanation
-`Signature`
-> All scans are signed for security purposes, if the signature is invalid the program will not use it *(e.g: Build mode)*
-
-> Here `"signature"`
-
 `Chunks`
 > All scans are split into chunks, the amount of chunks depends of the size of the 3D Zone
 
-> Here `"chunks"`
+> Here `chunks`
 
 `Chunk Id`
 > Inside the `chunks` list there is the `ids` of the chunks
 
 > Here `["1"],["2"],...`
 
-`Chunk Priority`
-> By default the priority is the same as the chunk id.
+`Chunk Order`
+> By default the order is the same as the chunk id.
 The user can change it by editing the file.
-Before building the user can choose to use the priority to control in what order the turtle has to build the chunks
+Before building the user can choose to use the order to control in what order the turtle has to build the chunks
 
-> Here `"priority" : 1`
+> Here `order = 1`
 
 `Layers`
 > It contains a list of dictionaries of `layer ids` *(here `["1"],["2"],...`)*, each layer represents a y-level (height).
 
-> Here `"layers"`
+> Here `layers`
 
 `Inside each layers`
 > Inside each layers there is a list of list, the `outer list` represents the x-axis, and the `inner list` represents the z-axis.  
