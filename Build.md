@@ -1,4 +1,6 @@
 # Required before building
+**[Look at the config parameters](Config#build)**
+
 ## Fuel
 
 The turtle needs fuel to perform actions *(such as move & rotate)*.
