@@ -9,15 +9,15 @@
 # Turtle
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
-| `initposition` | `vector` *(must be integer values)* | The position of the turtle at idle state. Only edit the inside of `vector.new()`, the 3 values represents *(from top to bottom)* the `x`,`y` and `z` coordinates | `x` |
-| `initfacing` | `string`: *(must be one of the following `x`,`-x`,`z` or `-z`)* | The facing direction of the turtle at idle state | `0,0,0` |
+| `initposition` | `vector` *(must be integer values)* | The position of the turtle at idle state. Only edit the inside of `vector.new()`, the 3 values represents *(from top to bottom)* the `x`,`y` and `z` coordinates | `0,0,0` |
+| `initfacing` | `string`: *(must be one of the following `x`,`-x`,`z` or `-z`)* | The facing direction of the turtle at idle state | `"x"` |
 
 
 # Scan
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
-| `placeholderBlockIfEmpty` | `string` | The exact `id` (with namespace) of the block to enter in the scan process if the block is "empty" (air) | `minecraft:air` |
-| `scanfilepreffix` | `string` | The prefix to use in the name of your file | `GuestUser` |
+| `placeholderBlockIfEmpty` | `string` | The exact `id` (with namespace) of the block to enter in the scan process if the block is "empty" (air) | `"minecraft:air"` |
+| `scanfilepreffix` | `string` | The prefix to use in the name of your file | `"GuestUser"` |
 | `autoupload` | `boolean` | Decide if the scan file result is automaticly upload to web | `false` |
 | `removeMCNamespace` | `boolean` | Decide if we remove the default `minecraft:` namespace for vanilla blocks. If set to `true` the file will be bigger | `true` |
 
@@ -30,4 +30,4 @@
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `enable` | `boolean` | Decide if DiscordHook is loaded | `false` |
-| `webhook` | `string` | The link | `` |
+| `webhook` | `string` | The link | `""` |
