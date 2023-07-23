@@ -19,7 +19,10 @@ By default in scan mode all the slots of the turtle is a `fuel slot`, meaning th
 ---
 
 # Scan file format
-Information about how **StructureCCloner** stores the scan data. 
+Information about how **StructureCCloner** stores the scan data.
+## File name
+The file name is composed of:
+- `scanResult_<placeholderBlockIfEmpty>_<date (format: "%Y-%m-%d_%H-%M-%S")>_<random integer to 9999>`
 ## File architecture
 The scan file result has the following architecture
 ```lua
