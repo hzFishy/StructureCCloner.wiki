@@ -88,7 +88,7 @@ The elements inside the inner list represents the blocks, here `"data"`.
 `For each item data`
 > For each scanned block data we store its `id` and how much it is used (`count`)
 
-> __Note:__ the first index will always be the `placeholderBlockIfEmpty`, even if none exists in the scanned volume (its count will be 0)
+> __Note:__ the first index will always be the `placeholderBlockIfEmpty` *([see config](Config))*, even if none exists in the scanned volume (its count will be 0)
 
 > __Note 2:__ for the `id`, the default namespace is `minecraft:`, so all minecraft vanilla blocks will not have this prefix *(example: `minecraft:smooth_quartz` turns into `smooth_quartz`)*, other modded blocks will have the fullname *(`modname:blockname`)*
 
