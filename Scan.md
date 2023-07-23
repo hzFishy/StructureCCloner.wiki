@@ -9,6 +9,9 @@
 ---
 
 # Required before scanning
+
+**[Look at the config parameters](Config#scan)**
+
 The turtle needs fuel to perform actions *(such as move & rotate)*.
 By default in scan mode all the slots of the turtle is a `fuel slot`, meaning that it will try to get fuel in those slots.
 
