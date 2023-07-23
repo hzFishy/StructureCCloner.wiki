@@ -7,8 +7,8 @@
 # Turtle
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
-| `initposition` | `vector` | The position of the turtle at idle state. Only edit the inside of `vector.new()`, the 3 values represents *(from top to bottom)* the `x`,`y` and `z` coordinates | `x` |
-| `initfacing` | `specific string`: (`x`,`-x`,`z` or `-z`) | The facing direction of the turtle at idle state | `0,0,0` |
+| `initposition` | `vector` *(must be integer values)* | The position of the turtle at idle state. Only edit the inside of `vector.new()`, the 3 values represents *(from top to bottom)* the `x`,`y` and `z` coordinates | `x` |
+| `initfacing` | `string`: *(must be one of the following `x`,`-x`,`z` or `-z`)* | The facing direction of the turtle at idle state | `0,0,0` |
 
 
 # Scan
