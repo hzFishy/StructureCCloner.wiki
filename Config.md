@@ -30,4 +30,4 @@
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `enable` | `boolean` | Decide if DiscordHook is loaded | `false` |
-| `webhook` | `string` | The link | `""` |
+| `webhook` | `string` | The webhook link (used if `enable` set to `true`) | `""` |
