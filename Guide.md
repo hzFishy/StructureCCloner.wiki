@@ -41,18 +41,25 @@ coordinates and facing direction.
 
 ---
 
-## Further information for each mode
+## Further knowledge for each mode
 - [Scan](Scan) mode
 - [Build](Build) mode
 
 ---
 
-## Required actions & knowledge for each mode
+## Required actions & knowledge for each mode before starting
 See what is required before:
 - [scanning](Scan#required-before-scanning)
 - [building](Build#required-before-building)
 
 ---
+
+## How-to guide for each mode
+- [Scanning](Scan#how-to-scan)
+- [Building](Build#how-to-build)
+
+---
+
 ## Config file
 [Here](Config) you can find information on how to use the `config` file.
 
