@@ -59,7 +59,7 @@ The scan file result has the following architecture
 
 [Real example (pastebin)](https://pastebin.com/qD0GgJAX) `9Kb, 600l`
 
-With:
+The turtle scanned the following volume (`16x16x2`)
 
 ![ScanExample_layer1](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer1.png)
 > Layer 1
@@ -68,10 +68,10 @@ With:
 > Layer 2
 
 
-> The scan result is saved as a lua object (list) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:`
+> The scan result is saved as a lua object (list) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:` (json)
 
 ## Global explanation
-The scan file result is devided into chunks *(or one chunk if smaller than 16x16)*.
+The scan file result is devided into chunks *(or one chunk if not bigger than 16x16)*.
 Each chunk is split into layers *(y-axis = height)*.
 
 Each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis.
@@ -79,6 +79,22 @@ Each layer contains a list of list, the outer list represents the x-axis, and th
 The elements inside the inner list represents the blocks, here `"data"`.
 
 ## Detailed explanation
+## Names
+`Block names`
+> To save space, each new scanned block data is added in the `names` table, its index represents its "number" *or "id"*
+
+> Here `names`
+
+`For each item data`
+> For each scanned block data we store its `id` and how much it is used (`count`)
+
+> __Note:__ the first index will always be the `placeholderBlockIfEmpty`, even if none exists in the scanned volume (its count will be 0)
+
+> __Note 2:__ for the `id`, the default namespace is `minecraft:`, so all minecraft vanilla blocks will not have this prefix *(example: `minecraft:smooth_quartz` turns into `smooth_quartz`)*, other modded blocks will have the fullname *(`modname:blockname`)*
+
+> Here `id` and `count`
+
+### Chunks
 `Chunks`
 > All scans are split into chunks, the amount of chunks depends of the size of the 3D Zone
 
@@ -94,10 +110,10 @@ The elements inside the inner list represents the blocks, here `"data"`.
 The user can change it by editing the file.
 Before building the user can choose to use the order to control in what order the turtle has to build the chunks
 
-> Here `order = 1`
+> Here `order`
 
 `Layers`
-> It contains a list of dictionaries of `layer ids` *(here `["1"],["2"],...`)*, each layer represents a y-level (height).
+> It contains a list of table of `layer ids` *(here `["1"],["2"],...`)*, each layer represents a y-level (height).
 
 > Here `layers`
 
@@ -108,13 +124,13 @@ The elements inside the `inner list` represents the blocks id.
 Here the `outer list` is
 ```lua
 {
-   inner list,
-   inner list,
-   ...,
-   inner list,
+  {nameid, ..., nameid}, -- inner list
+  {nameid, ..., nameid}, -- inner list
+   ...                   -- inner list
+  {nameid, ..., nameid}  -- inner list
 }
 ```
 Here the `inner list` is
 ```lua
-{"data", "data", "data", ...,"data"}
+{nameid, ..., nameid}
 ```
