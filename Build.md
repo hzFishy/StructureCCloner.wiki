@@ -13,6 +13,10 @@ The turtle needs to know where to get the needed building blocks.
 
 ---
 
+# How to build
+
+---
+
 # Options
 
 *[The following isn't implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329007)*
