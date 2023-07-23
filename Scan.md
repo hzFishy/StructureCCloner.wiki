@@ -1,9 +1,3 @@
-# Required before scanning
-The turtle needs fuel to perform actions *(such as move & rotate)*.
-By default in scan mode all the slots of the turtle is a `fuel slot`, meaning that it will try to get fuel in those slots.
-
----
-
 # Submodes
 ## Scanning methods
 | Hollow* | Full Keep* | Full |
@@ -11,6 +5,16 @@ By default in scan mode all the slots of the turtle is a `fuel slot`, meaning th
 | Default, doesn't get blocks behind others | Destroy and replace blocks to scan ALL blocks | Destroy ALL blocks, no replacing |
 
 **[Not implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33328824)*
+
+---
+
+# Required before scanning
+The turtle needs fuel to perform actions *(such as move & rotate)*.
+By default in scan mode all the slots of the turtle is a `fuel slot`, meaning that it will try to get fuel in those slots.
+
+---
+
+# How to scan
 
 ---
 
