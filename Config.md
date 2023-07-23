@@ -1,8 +1,8 @@
 # Global
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
-| `noLogging` | boolean | Choose if you want to log the performed actions, mostly for debugging, if you want to save space and optimize the seepd set it to `false` | `true` |
-| `detailedLogging` | boolean | Only work if `noLogging` is set to `true`, choose if you want to log more details (increase around 2 times the log amount) | `false` |
+| `noLogging` | `boolean` | Choose if you want to log the performed actions, mostly for debugging, if you want to save space and optimize the seepd set it to `false` | `true` |
+| `detailedLogging` | `boolean` | Only work if `noLogging` is set to `true`, choose if you want to log more details (increase around 2 times the log amount) | `false` |
 
 # Turtle
 | Name | Type | Description | Default |
