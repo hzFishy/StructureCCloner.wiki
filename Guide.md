@@ -1,15 +1,11 @@
-# Full guide Coming soon
-
----
-
-# Before starting
 ## Modes
 `StructureCCloner` contains multiple modes, each one has submodes for further customization
 
 | Name | Details |
 | --- | --- |
-| Scan | Scan a given 3D zone and outputs a `file` |
+| Scan | Scan a given 3D zone and outputs a `file` that can be uploaded on web|
 | Build | Builds the 3D zone from a `scan file output` |
+
 
 More information for each modes [here](#specific-information-for-each-mode).
 
@@ -28,7 +24,7 @@ The max distance before unloading a chunk depends of your settings if in singlep
 
 ---
 ## User inputs
-For each turtle the user has to give:
+For each turtle the user has to give in the [config file](Config):
 - the position of the turtle *(`x,y,z` coordinates)*
 - the facing direction of the turtle *(`x,-x,z,-z`)*
 
@@ -40,21 +36,19 @@ For each scan or build the user has to give:
 ![World Edit pos2 pos2 illustration](https://github.com/hzFishy/StructureCCloner/blob/3af16b8b790dd9166c05cf1520640e00d3b50b95/_wiki/assets/WE_2points3DZone.png)
 </details>
 
-*[When implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329687) the player will be able to enter data like `the position and the facing direction of the turtle` in the [`config file`](Config) to avoid re-entering the same data over time.*
-
 **Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own 
 coordinates and facing direction.
 
 ---
 
-## Specific information for each mode
+## Further information for each mode
 - [Scan](Scan) mode
 - [Build](Build) mode
 
 ---
 
 ## Required actions & knowledge for each mode
-What is required before:
+See what is required before:
 - [scanning](Scan#required-before-scanning)
 - [building](Build#required-before-building)
 
