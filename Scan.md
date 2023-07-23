@@ -5,11 +5,12 @@ By default in scan mode all the slots of the turtle is a `fuel slot`, meaning th
 ---
 
 # Submodes
-*[The following isn't implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33328824)*
 ## Scanning methods
-| Hollow | Full Keep | Full |
+| Hollow* | Full Keep* | Full |
 | --- | --- | --- |
 | Default, doesn't get blocks behind others | Destroy and replace blocks to scan ALL blocks | Destroy ALL blocks, no replacing |
+
+**[Not implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33328824)*
 
 ---
 
@@ -17,9 +18,6 @@ By default in scan mode all the slots of the turtle is a `fuel slot`, meaning th
 Information about how **StructureCCloner** stores the scan data. 
 ## File architecture
 The scan file result has the following architecture
-<details> 
-  <summary>Example</summary>
-
 ```lua
 {
   chunks = {
@@ -27,14 +25,14 @@ The scan file result has the following architecture
       order = 1,
       layers = {
         ["1"] = {
-          {"data", "data", "data", ..., "data"},
-          {"data", "data", "data", ..., "data"},
+          {nameid, ..., nameid},
+          {nameid, ..., nameid},
           ...
-          {"data", "data", "data", ..., "data"}
+          {nameid, ..., nameid}
         },
         ["2"] = {
-          {"data", "data", "data", ..., "data"},
-          {"data", "data", "data", ..., "data"},
+          {nameid, ..., nameid},
+          {nameid, ..., nameid},
           ...
         },
         ...
@@ -44,63 +42,31 @@ The scan file result has the following architecture
       ...
     },
     ...
+  },
+  names = {
+    {
+      id = "blockid",
+      count = 10
+    },
+    {
+      id = "blockid",
+      count = 25
+    },
+    ...
   }
 }
 ```
-</details>
-<details> 
-  <summary>Real example</summary>
 
-```lua
-{
-  chunks = {
-    [ "1" ] = {
-      order = 1,
-      layers = {
-        [ "1" ] = {
-          {
-            "minecraft:yellow_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:air",
-            "minecraft:air",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:blue_wool",
-            "minecraft:yellow_wool",
-          },
-          {
-            "minecraft:yellow_wool",
-            "minecraft:air",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:air",
-            "minecraft:air",
-            "minecraft:air",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:grass_block",
-            "minecraft:yellow_wool",
-          },
-        },
-      },
-    },
-  },
-}
-```
-</details>
+[Real example (pastebin)](https://pastebin.com/qD0GgJAX) `9Kb, 600l`
+
+With:
+
+![ScanExample_layer1](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer1.png)
+> Layer 1
+
+![ScanExample_layer2](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer2.png)
+> Layer 2
+
 
 > The scan result is saved as a lua object (list) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:`
 
