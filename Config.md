@@ -2,7 +2,7 @@
 ## Logging
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
-| `noLogging` | `boolean` | Choose if you want to log the performed actions, mostly for debugging, if you want to save space and optimize the seepd set it to `false` | `true` |
+| `noLogging` | `boolean` | Choose if you want to log the performed actions, mostly for debugging, if you want to save space and optimize the speed set it to `false` | `true` |
 | `detailedLogging` | `boolean` | Only work if `noLogging` is set to `true`, choose if you want to log more details (increase around 2 times the log amount) | `false` |
 
 
@@ -19,7 +19,7 @@
 | `placeholderBlockIfEmpty` | `string` | The exact `id` (with namespace) of the block to enter in the scan process if the block is "empty" (air) | `"minecraft:air"` |
 | `scanfilepreffix` | `string` | The prefix to use in the name of your file | `"GuestUser"` |
 | `autoupload` | `boolean` | Decide if the scan file result is automaticly upload to web | `false` |
-| `removeMCNamespace` | `boolean` | Decide if we remove the default `minecraft:` namespace for vanilla blocks. If set to `true` the file will be bigger | `true` |
+| `removeMCNamespace` | `boolean` | Decide if we remove the default `minecraft:` namespace for vanilla blocks. If set to `true` the scan file will be a little bit bigger | `true` |
 
 
 # Build
