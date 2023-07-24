@@ -1,5 +1,5 @@
 # Global
-# Logging
+## Logging
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `noLogging` | `boolean` | Choose if you want to log the performed actions, mostly for debugging, if you want to save space and optimize the seepd set it to `false` | `true` |
