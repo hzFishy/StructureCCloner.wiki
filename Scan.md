@@ -78,7 +78,7 @@ The turtle scanned the following volume (`16x16x2`)
 > Layer 2
 
 
-> The scan result is saved as a lua object (list) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:` (json)
+> The scan result is saved as a lua object (table) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:` (json)
 
 ## Global explanation
 The scan file result is devided into chunks *(or one chunk if not bigger than 16x16)*.
@@ -86,7 +86,7 @@ Each chunk is split into layers *(y-axis = height)*.
 
 Each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis.
 
-The elements inside the inner list represents the blocks, here `"data"`.
+The elements inside the inner list represents the blocks, here `"nameid"`.
 
 ## Detailed explanation
 ## Names
