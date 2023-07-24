@@ -20,6 +20,7 @@
 | `scanfilepreffix` | `string` | The prefix to use in the name of your file | `"GuestUser"` |
 | `autoupload` | `boolean` | Decide if the scan file result is automaticly upload to web | `false` |
 | `removeMCNamespace` | `boolean` | Decide if we remove the default `minecraft:` namespace for vanilla blocks. If set to `true` the scan file will be a little bit bigger | `true` |
+| `fuelSlots` | `table` *(the values must be between `1` and `16`)* | A list of one or more integers that define what slots the turtle can use while scanning | `{1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16}` |
 
 
 # Build
