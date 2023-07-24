@@ -23,7 +23,7 @@ The max distance before unloading a chunk depends of your settings if in singlep
 *Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)*
 
 ---
-## User inputs
+## Required User inputs
 For each turtle the user has to give in the [config file](Config):
 - the position of the turtle *(`x,y,z` coordinates)*
 - the facing direction of the turtle *(`x,-x,z,-z`)*
