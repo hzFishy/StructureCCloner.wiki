@@ -1,9 +1,7 @@
 # Required before building
-**[Look at the config parameters](Config#build)**
-
-## Fuel
-
-The turtle needs fuel to perform actions *(such as move & rotate)*.
+- **[Look at the config parameters](Config#build)**
+- Be sure to have set the [turtle required parameters](Guide#required-user-inputs)
+- The turtle needs fuel to perform actions *(such as move & rotate)*.
 
 [See fuel slots](#fuel-slots)
 
