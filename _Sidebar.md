@@ -1,4 +1,4 @@
-![BannerLogo](https://github.com/hzFishy/StructureCCloner/blob/c2fde698ffd7861101aef2b10a89f9580c070cec/_wiki/assets/BannerLogo.png)
+![Logo image](https://github.com/hzFishy/StructureCCloner/blob/6ae06dab1e9a1fa4f2170b7409055dafa299011d/_wiki/assets/BaseLogo_small.png)
 ---
 ```json
 The wiki is under construction,
