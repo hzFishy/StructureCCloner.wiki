@@ -31,16 +31,16 @@ The scan file result has the following architecture
 ```lua
 {
   chunks = {
-    ["1"] = {
+    {
       order = 1,
       layers = {
-        ["1"] = {
+        {
           {nameid, ..., nameid},
           {nameid, ..., nameid},
           ...
           {nameid, ..., nameid}
         },
-        ["2"] = {
+        {
           {nameid, ..., nameid},
           {nameid, ..., nameid},
           ...
@@ -48,7 +48,7 @@ The scan file result has the following architecture
         ...
       }
     },
-    ["2"] = {
+    {
       ...
     },
     ...
@@ -67,21 +67,10 @@ The scan file result has the following architecture
 }
 ```
 
-[Real example (pastebin)](https://pastebin.com/qD0GgJAX) `9Kb, 600l`
-
-The turtle scanned the following volume (`16x16x2`)
-
-![ScanExample_layer1](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer1.png)
-> Layer 1
-
-![ScanExample_layer2](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer2.png)
-> Layer 2
-
-
-> The scan result is saved as a lua object (table) for better performance, this is why you can see *unusual* stuff like `[ "1" ]` or `=` instead of `:` (json)
+> The scan result is saved as a lua object (table) for better performance, this is why you can see *unusual* stuff like `=` instead of `:` *(json format)*
 
 ## Global explanation
-The scan file result is devided into chunks *(or one chunk if not bigger than 16x16)*.
+The scan file result is devided into chunks *(or one chunk if both `x,z` axes are not exceeding `16` blocks)*.
 Each chunk is split into layers *(y-axis = height)*.
 
 Each layer contains a list of list, the outer list represents the x-axis, and the inner list represents the z-axis.
@@ -144,3 +133,33 @@ Here the `inner list` is
 ```lua
 {nameid, ..., nameid}
 ```
+---
+
+## Examples
+### Basic
+
+The turtle scanned the following volume (`16x16x2`)
+
+![ScanExample_layer1](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer1.png)
+> Layer 1
+
+![ScanExample_layer2](https://github.com/hzFishy/StructureCCloner/blob/a475c09949048aa17e21c73af72d32517f3d76e8/_wiki/assets/ScanExample_layer2.png)
+> Layer 2
+
+[Result](https://pastebin.com/qD0GgJAX) `9Kb, 600l` *(pastebin)*
+> Note: [`showIndexs`](Config#scan) was set to `true`
+
+### Multiple chunks
+The turtle scanned the following volume (`1x17x1`)
+
+![scanExample_2chunksnotfilled](https://github.com/hzFishy/StructureCCloner/blob/7b29ca04c7df5e38bddd4c1de0269bdd1321950b/_wiki/assets/scanExample_2chunksnotfilled.png)
+
+> The green zone represents the scanned zone
+
+Since one of the `x,z` axes are exceeding `16` blocks, the `1x17x1` volume is splited into 2 sub-volumes, here called `chunks`
+
+> - The 2 yellow blocks represents the start and end points of the `first` chunk
+> - The 2 redblocks represents the start and end points of the `second` chunk
+
+[Result](https://pastebin.com/qD0GgJAX) `1Kb, 600l` *(pastebin)*
+> Note: [`showIndexs`](Config#scan) was set to `false`
