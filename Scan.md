@@ -12,8 +12,7 @@
 
 - **[Look at the `scan` config parameters](Config#scan)**
 - Be sure to have set the [turtle required parameters](Guide#required-user-inputs)
-- The turtle needs fuel to move.
-By default in scan mode not all of the slots of the turtle is a `fuel slot`, meaning that it will try to get fuel in those slots only. You can change this in the `config file`.
+- The turtle needs fuel to move. See `fuelSlots` and `fuelChest` in the [`config file`](Config#scan).
 
 ---
 
