@@ -12,7 +12,7 @@
 
 - **[Look at the `scan` config parameters](Config#scan)**
 - Be sure to have set the [turtle required parameters](Guide#required-user-inputs)
-- The turtle needs fuel to perform actions *(such as move & rotate)*.
+- The turtle needs fuel to perform actions *(such as move)*.
 By default in scan mode not all of the slots of the turtle is a `fuel slot`, meaning that it will try to get fuel in those slots only. You can change this in the `config file`.
 
 ---
