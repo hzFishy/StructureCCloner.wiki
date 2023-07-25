@@ -149,6 +149,8 @@ The turtle scanned the following volume (`16x16x2`)
 [Result](https://pastebin.com/qD0GgJAX) `9Kb, 600l` *(pastebin)*
 > Note: [`showIndexs`](Config#scan) was set to `true`
 
+> Note 2: the `names` table isn't representative of the [actual file architecture](Scan#file-architecture), `count` doesn't show because it wasn't implemented when the test was run
+
 ### Multiple chunks
 The turtle scanned the following volume (`1x17x1`)
 
