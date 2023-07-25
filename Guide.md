@@ -23,6 +23,7 @@ The max distance before unloading a chunk depends of your settings if in singlep
 *Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)*
 
 ---
+
 ## Required User inputs
 For each turtle the user has to give in the [config file](Config):
 - the position of the turtle *(`x,y,z` coordinates)*
@@ -38,6 +39,12 @@ For each scan or build the user has to give:
 
 **Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own 
 coordinates and facing direction.
+
+---
+## Miscellaneous
+## Fuel
+The accepted fuel items are:
+- coal
 
 ---
 
