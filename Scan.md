@@ -161,5 +161,5 @@ Since one of the `x,z` axes are exceeding `16` blocks, the `1x17x1` volume is sp
 > - The 2 yellow blocks represents the start and end points of the `first` chunk
 > - The 2 redblocks represents the start and end points of the `second` chunk
 
-[Result](https://pastebin.com/qD0GgJAX) `1Kb, 600l` *(pastebin)*
+[Result](https://pastebin.com/P0FjJ4q3) `1Kb, 76` *(pastebin)*
 > Note: [`showIndexs`](Config#scan) was set to `false`
