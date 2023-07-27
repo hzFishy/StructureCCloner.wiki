@@ -7,7 +7,7 @@
 | Build | Builds the 3D zone from a `scan file output` |
 
 
-More information for each modes [here](#specific-information-for-each-mode).
+More information for each modes [here](#further-knowledge-for-each-mode).
 
 
 ## Turtle usage
