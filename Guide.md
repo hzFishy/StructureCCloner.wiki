@@ -11,7 +11,7 @@ More information for each modes [here](#specific-information-for-each-mode).
 
 
 ## Turtle usage
-The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33333728))*.
+The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/hzFishy/StructureCCloner/issues/3)*.
 
 ---
 
@@ -20,7 +20,7 @@ The player has to be close to the turtle since the turtle stops all program exec
 
 The max distance before unloading a chunk depends of your settings if in singleplayer or the server settings if in multiplayer.
 
-*Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329715)*
+*Resuming tasks after program reboot if it got shut down while running [is planned](https://github.com/hzFishy/StructureCCloner/issues/4)*
 
 ---
 
