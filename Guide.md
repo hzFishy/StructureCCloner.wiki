@@ -38,7 +38,7 @@ For each scan or build the user has to give:
 </details>
 
 **Unexpected behaviour is expected if the inputs are wrong**. The turtle cannot directly get its own 
-coordinates and facing direction.
+coordinates and facing direction. *See issue [Known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)*
 
 ---
 ## Miscellaneous
