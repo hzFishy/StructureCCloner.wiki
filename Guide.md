@@ -54,10 +54,10 @@ The accepted fuel items are:
 
 ---
 
-## Required actions & knowledge for each mode before starting
+## Setup for each mode before starting
 See what is required before:
-- [scanning](Scan#required-before-scanning)
-- [building](Build#required-before-building)
+- [scanning](Scan#setup)
+- [building](Build#setup)
 
 ---
 
