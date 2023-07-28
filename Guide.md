@@ -42,6 +42,7 @@ For each scan or build the user has to give:
 coordinates and facing direction. *See issue [Known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)*
 
 ---
+
 ## Miscellaneous
 ## Fuel
 The accepted fuel items are:
@@ -49,12 +50,17 @@ The accepted fuel items are:
 
 ---
 
-## Further knowledge for each mode
-- [Scan](Scan) mode
-- [Build](Build) mode
+## Global setup
+### Turtle default inputs
+Be sure to have set the [turtle required parameters](#required-user-inputs)
+### Fuel and fuel chests
+The turtle needs fuel to move. See `fuelSlots` and `fuelChest` in the [`config file`](Config).
+> Note: each mode have its own `fuelSlots` and `fuelChest` config, be sure to set the appropriate ones depending on the mode you choose
+
+> Note 2: It is extremely recommended to place the `fuelChest` close *(not more than a few blocks away)* to the spawn position of the turtle
+
 
 ---
-
 ## Setup for each mode before starting
 See what is required before:
 - [scanning](Scan#setup)
@@ -65,6 +71,12 @@ See what is required before:
 ## How-to guide for each mode
 - [Scanning](Scan#how-to-scan)
 - [Building](Build#how-to-build)
+
+---
+
+## Further knowledge for each mode
+- [Scan](Scan) mode
+- [Build](Build) mode
 
 ---
 
