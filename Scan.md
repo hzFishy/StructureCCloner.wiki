@@ -9,10 +9,8 @@
 ---
 
 # Setup
-
+- See [Global setup](Guide#global-setup)
 - **[Look at the `scan` config parameters](Config#scan)**
-- Be sure to have set the [turtle required parameters](Guide#required-user-inputs)
-- The turtle needs fuel to move. See `fuelSlots` and `fuelChest` in the [`config file`](Config#scan).
 
 ---
 
