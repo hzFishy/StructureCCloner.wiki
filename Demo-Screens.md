@@ -1,15 +1,15 @@
 # Global
-![](https://github.com/hzFishy/StructureCCloner/blob/4d0dac21c3f7dfee7983fc1ba516737b7b6e2ad9/_wiki/assets/IG/Term_modes.png)
+![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_modes.png)
 ---
 # Modes
 ## Scan
 ### Inputs
-![](https://github.com/hzFishy/StructureCCloner/blob/4d0dac21c3f7dfee7983fc1ba516737b7b6e2ad9/_wiki/assets/IG/Term_scan_input.png)
+![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_scan_input.png)
 ### Submodes
-![](https://github.com/hzFishy/StructureCCloner/blob/4d0dac21c3f7dfee7983fc1ba516737b7b6e2ad9/_wiki/assets/IG/Term_scan_submodes.png)
+![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_scan_submodes.png)
 ### Start
-![](https://github.com/hzFishy/StructureCCloner/blob/4d0dac21c3f7dfee7983fc1ba516737b7b6e2ad9/_wiki/assets/IG/Term_scan_start.png)
+![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_scan_start.png)
 ### Finish
-![](https://github.com/hzFishy/StructureCCloner/blob/4d0dac21c3f7dfee7983fc1ba516737b7b6e2ad9/_wiki/assets/IG/Term_scan_finish.png)
+![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_scan_finish.png)
 ---
 ## Build
