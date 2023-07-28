@@ -1,7 +1,6 @@
 # Setup
 - **[Look at the config parameters](Config#build)**
-- Be sure to have set the [turtle required parameters](Guide#required-user-inputs)
-- The turtle needs fuel to move.
+- **[Look at the `scan` config parameters](Config#scan)**
 
 [See fuel slots](#fuel-slots)
 
