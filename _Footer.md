@@ -1,1 +1,1 @@
-![Logo image](https://github.com/hzFishy/StructureCCloner/blob/0a6b6dbb0d2aaa773f24055e8449f899686a49f2/_wiki/assets/BannerLogo2.png)
+![Logo Banner](https://github.com/hzFishy/StructureCCloner/blob/3d998e2cae3267d50e2ebff64fe29e2a595f01be/_wiki/assets/BannerLogo2.png)
