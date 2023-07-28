@@ -121,8 +121,8 @@ Here the `inner list` is
 
 ---
 
-## Examples
-### Basic
+# Examples
+## Basic
 
 The turtle scanned the following volume (`4x3x2`) (`x*y*z`)
 - **Layers:** 1,2 & 3
