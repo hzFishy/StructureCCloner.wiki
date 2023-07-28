@@ -11,6 +11,7 @@ things can miss, change or be incorrect
 
 # Learn
 - ## [Guide](Guide)
+- ## [Demos & Screens](Demos-&-Screens)
 ## Modes
 - ## [Scan](Scan)
 - ## [Build](Build)
