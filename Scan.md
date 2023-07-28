@@ -8,7 +8,7 @@
 
 ---
 
-# Required before scanning
+# Setup
 
 - **[Look at the `scan` config parameters](Config#scan)**
 - Be sure to have set the [turtle required parameters](Guide#required-user-inputs)
