@@ -41,7 +41,8 @@ For each scan or build the user has to give:
 </details>
 
 ```json
-Unexpected behaviour is expected if the inputs are wrong. The turtle cannot directly get its own coordinates and facing direction
+Unexpected behaviour is expected if the inputs are wrong.
+The turtle cannot directly get its own coordinates and facing direction
 ```
 *See issue [Known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)*
 
