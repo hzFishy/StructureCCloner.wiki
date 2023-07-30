@@ -63,22 +63,15 @@ The turtle needs fuel to move. See `fuelSlots` and `fuelChest` in the [`config f
 
 > Note 2: It is extremely recommended to place the `fuelChest` close *(not more than a few blocks away)* to the spawn position of the turtle
 
-
----
-## Setup for each mode before starting
-See what is required before:
-- [scanning](Scan#setup)
-- [building](Build#setup)
-
 ---
 
 ## How-to guide for each mode
-- [Scanning](Scan#how-to-scan)
-- [Building](Build#how-to-build)
+- How to [scan](Scan#how-to-scan)
+- How to [build](Build#how-to-build)
 
 ---
 
-## Further knowledge for each mode
+## All knowledge for each mode
 - [Scan](Scan) mode
 - [Build](Build) mode
 
