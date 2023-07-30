@@ -9,6 +9,7 @@
 ---
 
 # Setup
+**Before going any further you must have followed the [global setup](Guide#global-setup)**
 - See [Global setup](Guide#global-setup)
 - **[Look at the `scan` config parameters](Config#scan)**
 
