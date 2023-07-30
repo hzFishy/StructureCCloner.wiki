@@ -12,7 +12,7 @@
    - Downloading and using a file hosted on:
      - pastebin
      - a custom web service (e.g: Github)
-3. **A summary of all the needed blocks will apear**
+4. **A summary of all the needed blocks will apear**
    > Note: this same summary can be found in the scan file inside the `names` table
 ---
 
