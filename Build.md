@@ -7,6 +7,7 @@
  
 # How to build
 1. **Do [setup](#setup)**
+1. **Start the turtle**
 2. **Select `build` mode**
 3. **Select the file you want to use, you have the choice between the following methods:**
    - Using a file from local storage inside the turtle
