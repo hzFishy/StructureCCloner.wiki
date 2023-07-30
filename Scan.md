@@ -10,6 +10,8 @@
 
 # Setup
 **Before going any further you must have followed the [global setup](Guide#global-setup)**
+> Extra note: `DiscordHook` is a simple and cool way of getting notified when the turtle finished the job ! [See config](Config#discordhook)
+
 - See [Global setup](Guide#global-setup)
 - **[Look at the `scan` config parameters](Config#scan)**
 
