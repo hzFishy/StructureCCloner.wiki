@@ -12,6 +12,7 @@
    - Using a file from local storage inside the turtle
    - Downloading and using a drag and droped file
    - Downloading and using a file hosted on:
+     - StructureCCloner storage
      - pastebin
      - a custom web service (e.g: Github)
 4. **A summary of all the needed blocks will apear**
