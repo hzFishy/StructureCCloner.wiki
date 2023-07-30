@@ -25,10 +25,12 @@ The max distance before unloading a chunk depends of your settings if in singlep
 ---
 
 ## Required User inputs
+### Turtle
 For each turtle the user has to give in the [config file](Config):
 - the position of the turtle *(`x,y,z` coordinates)*
 - the facing direction of the turtle *(`x,-x,z,-z`)*
 
+## Scan & build
 For each scan or build the user has to give:
 - the 2 coordinates points (bottom left & top right) representing the 3D zone *(same as `World Edit` `pos1` and `pos2`)*
 <details> 
