@@ -19,7 +19,7 @@
 1. **Do [setup](#setup)**
 2. **Select `scan` mode**
 3. **Enter the required inputs**
-   > Start & End vector points *([How to choose](Guide#required-user-inputs) , [Examples](#basic))*
+   > Start & End vector points *([How to choose](Guide#turtle) , [Examples](#basic))*
 4. **Select a submode**
    > See [Submodes](#submodes)
 5. **Let the scan run and finish**
