@@ -4,7 +4,8 @@
 ---
  
 # How to build
-1. Select the file you want to use, you have the choice between the following methods:
+1. __Do [setup](setup)__
+2. __Select the file you want to use, you have the choice between the following methods:__
    - Using a file from local storage inside the turtle
    - Downloading and using a drag and droped file
    - Downloading and using a file hosted on:
