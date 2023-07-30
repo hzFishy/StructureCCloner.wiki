@@ -19,6 +19,7 @@
 
 # How to scan
 1. **Do [setup](#setup)**
+1. **Start the turtle**
 2. **Select `scan` mode**
 3. **Enter the required inputs**
    > Start & End vector points *([How to choose](Guide#turtle) , [Examples](#basic))*
