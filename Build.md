@@ -6,6 +6,7 @@
 # How to build
 1. Select the file you want to use, you have the choice between the following methods:
    - Using a file from local storage inside the turtle
+   - Drag and drop the file
    - Downloading and using a file hosted on:
      - pastebin
      - a custom web service (e.g: Github)
