@@ -40,9 +40,8 @@ For each scan or build the user has to give:
 ![World Edit pos1 pos2 illustration 2](https://github.com/hzFishy/StructureCCloner/blob/cdf3db1e50326f14a82a87a4e4894e0306b8bc0b/_wiki/assets/WE_2points3DZone2.png)
 </details>
 
-```diff
-- Unexpected behaviour is expected if the inputs are wrong. The turtle cannot directly get its own 
-- coordinates and facing direction
+```json
+Unexpected behaviour is expected if the inputs are wrong. The turtle cannot directly get its own coordinates and facing direction
 ```
 *See issue [Known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)*
 
