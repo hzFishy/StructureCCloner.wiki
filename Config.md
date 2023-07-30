@@ -27,6 +27,8 @@
 | `dropoffChest` | `vector` | Required if `dropoff` is true. The coordinates of the dropoff chest with 1 added for the y axis (like `fuelChest`). | `0,0,0``|
 
 # Build
+| Name | Type | Description | Default |
+| --- | --- | --- | --- |
 | `fuelSlots` | `table` *(the values must be between `1` and `16`)* | A list of one or more integers that define what slots the turtle can use for storing [fuel](Guide#fuel) while building. All the slots that isn't a `fuelSlot` will turn into a `storage block` slot | `{1,2,3}` |
 
 
