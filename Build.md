@@ -1,6 +1,6 @@
 # Setup
 **Before going any further you must have followed the [global setup](Guide#global-setup)**
-- **[Look at the config parameters](Config#build)**
+- **[Look at the `build` config parameters](Config#build)**
 ---
  
 # How to build
