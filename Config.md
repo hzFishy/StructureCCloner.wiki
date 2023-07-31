@@ -31,8 +31,8 @@
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `fuelSlots` | `table` *(the values must be between `1` and `16`)* | A list of one or more integers that define what slots the turtle can use for storing [fuel](Guide#fuel) while building. All the slots that isn't a `fuelSlot` will turn into a `storage block` slot | `{1,2,3}` |
-| `ressourceChest` | `vector` | The coordinates of the ressource chest with 1 added for the y axis (like `fuelChest`) | `0,0,0`|
-
+| `ressourceChestModem` | `vector` | The coordinates of the ressource chest modem with 1 added for the y axis (like `fuelChest`). The modem has to be on (red) and connected to a chest | `0,0,0`|
+| `ressourceChestType` | `string` *(The `id` of the block, e.g: `minecraft:dirt`)* | The `id` of the chest where the ressources for building are. If the type/id is incorrect the turtle will not be able to get anything | `minecraft:chest` |
 
 # Dependencies
 ## DiscordHook
