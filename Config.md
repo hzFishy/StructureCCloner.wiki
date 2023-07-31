@@ -22,7 +22,7 @@
 | `removeMCNamespace` | `boolean` | Decide if we remove the default `minecraft:` namespace for vanilla blocks. If set to `true` the scan file will be a little bit bigger | `true` |
 | `showIndexs` | `boolean` | Decide if the index of the `chunks` and `layers` should be *humanly readable* in the scan file. This is useful if you want to find more easily a specific "line/id" to look/edit it | `false` |
 | `fuelSlots` | `table` *(the values must be between `1` and `16`)* | A list of one or more integers that define what slots the turtle can use for storing [fuel](Guide#fuel) while scanning. All the slots that isn't a `fuelSlot`  will turn into a `storage block` slot | `{1,2,3}` |
-| `fuelChest` | `vector` | The coordinates of the fuel chest with 1 added for the y axis *(if your chest is located at `10,4,20`, enter `10,5,20`)*| `0,0,0`
+| `fuelChest` | `vector` | The coordinates of the fuel chest with 1 added for the y axis *(if your chest is located at `10,4,20`, enter `10,5,20`)*| `0,0,0` |
 | `dropoff` | `boolean` | Define if the turtle has to empty the block slots if all slots are taken (when inventory full) | `false` |
 | `dropoffChest` | `vector` | Required if `dropoff` is true. The coordinates of the dropoff chest with 1 added for the y axis (like `fuelChest`). | `0,0,0``|
 
@@ -31,6 +31,7 @@
 | Name | Type | Description | Default |
 | --- | --- | --- | --- |
 | `fuelSlots` | `table` *(the values must be between `1` and `16`)* | A list of one or more integers that define what slots the turtle can use for storing [fuel](Guide#fuel) while building. All the slots that isn't a `fuelSlot` will turn into a `storage block` slot | `{1,2,3}` |
+| `fuelChest` | `vector` | The coordinates of the fuel chest with 1 added for the y axis *(if your chest is located at `10,4,20`, enter `10,5,20`)*| `0,0,0` |
 | `ressourceChestModem` | `vector` | The coordinates of the ressource chest modem with 1 added for the y axis (like `fuelChest`). The modem has to be on (red) and connected to a chest | `0,0,0`|
 | `ressourceChestType` | `string` *(The `id` of the block, e.g: `minecraft:dirt`)* | The `id` of the chest where the ressources for building are. If the type/id is incorrect the turtle will not be able to get anything | `minecraft:chest` |
 
