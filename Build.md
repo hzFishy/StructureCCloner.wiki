@@ -16,8 +16,10 @@
      - StructureCCloner storage
      - pastebin
      - a custom web service (e.g: Github)
-4. **A summary of all the needed blocks will apear**
+4. **A summary of all the needed blocks will apear** *(Discord & InGame)*
    > Note: this same summary can be found in the scan file inside the `names` table
+5. **A check will be performed to see if any blocks and counts are missing inside the ressource chest**
+   > If blocks are missing you cannot perform the build mode and you will get a list of the missing blocks and counts *(Discord & InGame)*
 ---
 
 # Submodes
