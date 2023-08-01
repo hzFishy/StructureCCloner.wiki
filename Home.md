@@ -6,8 +6,14 @@ Welcome to the __StructureCCloner__ wiki!
 ![GitHub repo file count (file extension)](https://img.shields.io/github/directory-file-count/hzFishy/StructureCCloner/src?label=Total%20files&color=%2307a858)
 ![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/t/hzFishy/StructureCCloner?label=Total%20commits)
 
-
 >__StructureCCloner__ is a simple way to `clone` a 3D zone and `rebuild` it _anywhere_ using the Minecraft `ComputerCraft:Tweaked` mod
+
+# Features
+- Custom size
+- Highly customisable
+- Multiple modes and submodes
+- Fast and easy file upload and transfer between StructureCCloner web storage, pastebin or any custom source
+
 
 # Starting pages
 > - [About](About)
