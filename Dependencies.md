@@ -8,3 +8,8 @@
 See [config parameters](Config#discordhook)
 
 The code was slightly modified, added a new function `update` to update a already sent message using the id. Added a return value inside `send` (the message id)
+## Demo
+### Scan
+![](https://github.com/hzFishy/StructureCCloner/blob/159e3b3499fe4512d43245effc5c30d84a2ca29e/_wiki/assets/Discord/Discord_Scan.png)
+### Build
+![](https://github.com/hzFishy/StructureCCloner/blob/159e3b3499fe4512d43245effc5c30d84a2ca29e/_wiki/assets/Discord/Discord_build_summary.png)
