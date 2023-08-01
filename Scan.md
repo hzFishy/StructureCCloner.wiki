@@ -26,7 +26,7 @@
 4. **Select a submode**
    > See [Submodes](#submodes)
 5. **Let the scan run and finish**
-6. At the end *(if [`autoupload`](Config#scan) is false)* a [prompt](Demos-&-Screens#finish) will appear asking if you want to upload your scan file result file to the StrcutureCCloner storage.
+6. At the end *(if [`autoupload`](Config#scan) is false)* a [prompt](Demos-&-Screens#finish) will appear asking if you want to upload your scan file result file to the StrcutureCCloner web storage or pastebin.
 
 ---
 
