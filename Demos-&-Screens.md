@@ -1,3 +1,5 @@
+[See Discord demo images](#Discord)
+
 # Global
 ![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_modes.png)
 ---
@@ -29,3 +31,9 @@ Methods:
 > Here when drag & drop in multiple files at the same time
 
 ![](https://github.com/hzFishy/StructureCCloner/blob/f76fd85d684eb56208502c5ab907522236eeee2c/_wiki/assets/IG/Term_build_inputs_select_draganddrop.png)
+
+# Discord
+### Scan
+![](https://github.com/hzFishy/StructureCCloner/blob/159e3b3499fe4512d43245effc5c30d84a2ca29e/_wiki/assets/Discord/Discord_Scan.png)
+### Build
+![](https://github.com/hzFishy/StructureCCloner/blob/159e3b3499fe4512d43245effc5c30d84a2ca29e/_wiki/assets/Discord/Discord_build_summary.png)
