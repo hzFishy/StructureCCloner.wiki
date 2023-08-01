@@ -1,3 +1,5 @@
+More customisation is planned, see the [project backlog](https://github.com/users/hzFishy/projects/8)
+
 # Global
 ## Logging
 | Name | Type | Description | Default |
