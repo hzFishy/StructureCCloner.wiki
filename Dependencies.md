@@ -8,4 +8,5 @@
 See [config parameters](Config#discordhook)
 
 The code was slightly modified, added a new function `update` to update a already sent message using the id. Added a return value inside `send` (the message id)
+
 [See Discord demo images](Demos-&-Screens#discord)
