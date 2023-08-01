@@ -8,7 +8,7 @@ Welcome to the __StructureCCloner__ wiki!
 
 >__StructureCCloner__ is a simple way to `clone` a 3D zone and `rebuild` it _anywhere_ using the Minecraft `ComputerCraft:Tweaked` mod
 
-# Features
+# Main features
 - Custom size
 - Highly customisable
 - Multiple modes and submodes
