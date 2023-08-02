@@ -1,5 +1,8 @@
 # Please __see [known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)__ before trying any modes
 
+## Install
+See [releases](https://github.com/hzFishy/StructureCCloner/releases) and branchs for source code
+
 
 ## Modes
 `StructureCCloner` contains multiple modes, each one has submodes for further customization
