@@ -1,3 +1,6 @@
+# Please __see [known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)__ before trying any modes
+
+
 ## Modes
 `StructureCCloner` contains multiple modes, each one has submodes for further customization
 
@@ -44,7 +47,7 @@ For each scan or build the user has to give:
 Unexpected behaviour is expected if the inputs are wrong.
 The turtle cannot directly get its own coordinates and facing direction
 ```
-*See issue [Known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)*
+*See [known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)*
 
 ---
 
