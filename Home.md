@@ -15,6 +15,7 @@ Welcome to the __StructureCCloner__ wiki!
 - Fast and easy file upload and transfer between StructureCCloner web storage, pastebin or any custom source
 
 # See [demos & screenshots](demos-&-screens)
+See [releases](https://github.com/hzFishy/StructureCCloner/releases) and branchs for source code
 
 # Starting pages
 > - [About](About)
