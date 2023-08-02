@@ -49,6 +49,9 @@ The turtle cannot directly get its own coordinates and facing direction
 ---
 
 ## Miscellaneous
+## Discord messages
+If you want you can receive messages from the turtle in any Discord channel using Discord Webhooks ! See [details](Dependencies#discordhook-cc)
+
 ## Fuel
 The accepted fuel items are:
 - coal
