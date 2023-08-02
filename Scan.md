@@ -41,7 +41,7 @@ The turtle scanned the following volume (`4x3x2`) (`x*y*z`)
 ![Example_Basic_l2](https://github.com/hzFishy/StructureCCloner/blob/e18d4b48d3fa9b76c3a4b28dc43a9f0813913179/_wiki/assets/Examples/Example_Basic_l2.png)
 ![Example_Basic_l3](https://github.com/hzFishy/StructureCCloner/blob/e18d4b48d3fa9b76c3a4b28dc43a9f0813913179/_wiki/assets/Examples/Example_Basic_l3.png)
 
-- **Axes:** `x`: red, `y`: green & `z`: blue 
+- **Axis:** `x`: red, `y`: green & `z`: blue 
 
 ![Example_Basic_axes](https://github.com/hzFishy/StructureCCloner/blob/6844967362c4af7648a514431a81379446fa9919/_wiki/assets/Examples/Example_Basic_axes.png)
 
