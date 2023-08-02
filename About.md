@@ -12,3 +12,5 @@ You can `rebuild` from any compatible `StructureCCloner scan file`, meaning that
 This project is developed by hzFishy on his free time, bear in mind that the project can have bumps of activity and inactivity across time.
 
 You can follow the [backlog](https://github.com/users/hzFishy/projects/8/views/1) of the project as well as [request features](Support,-bug-reports-&-feature-requests)
+
+# See [main features](Home#main-features)
