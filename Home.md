@@ -16,6 +16,7 @@ Welcome to the __StructureCCloner__ wiki!
 
 # See [demos & screenshots](demos-&-screens)
 See [releases](https://github.com/hzFishy/StructureCCloner/releases) and branchs for source code
+# See [Installation](Guide#install)
 
 # Starting pages
 > - [About](About)
