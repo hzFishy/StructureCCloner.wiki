@@ -14,6 +14,7 @@ Welcome to the __StructureCCloner__ wiki!
 - Multiple modes and submodes
 - Fast and easy file upload and transfer between StructureCCloner web storage, pastebin or any custom source
 
+# See [demos & screenshots](demos-&-screens)
 
 # Starting pages
 > - [About](About)
