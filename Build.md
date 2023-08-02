@@ -6,6 +6,7 @@
 ---
  
 # How to build
+1. **See [known limitations](https://github.com/hzFishy/StructureCCloner/issues/2) ⚠️**
 1. **Do [setup](#setup)**
 1. **Start the turtle**
 2. **Select `build` mode**
