@@ -49,6 +49,13 @@ The turtle cannot directly get its own coordinates and facing direction
 ---
 
 ## Miscellaneous
+## Logs
+At each reboot the turtle removes all previous log files.
+
+Tip: if you don't want to delete a specific log file when rebooting just add `_` at the beginning.
+
+For example if you want to keep `logFileDefault.0.md` rename it to `_logFileDefault.0.md` *(of course you can rename it `_<whatever>`)*
+
 ## Discord messages
 If you want you can receive messages from the turtle in any Discord channel using Discord Webhooks ! See [details](Dependencies#discordhook-cc)
 
