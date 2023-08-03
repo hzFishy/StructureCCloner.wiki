@@ -10,7 +10,7 @@ Welcome to the __StructureCCloner__ wiki!
 
 # Main features
 - Custom size
-- Highly customisable
+- Highly configurable
 - Multiple modes and submodes
 - Fast and easy file upload and transfer between StructureCCloner web storage, pastebin or any custom source
 
