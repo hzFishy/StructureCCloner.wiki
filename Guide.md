@@ -33,7 +33,7 @@ The max distance before unloading a chunk depends of your settings if in singlep
 
 ## Required User inputs
 ### Turtle
-**The turtle has to be placed outisde the scan/build zone, asweel as being (if possible) at the same height (bottom layer) and at least one on the left (-1 z). See [example](Scan#example-of-a-setup)**
+**The turtle has to be placed outisde the scan/build zone, aswel as being (if possible) at the same height (bottom layer) and at least one on the left (-1 z). See [example](Scan#example-of-a-setup)**
 For each turtle the user has to give in the [config file](Config):
 - the position of the turtle *(`x,y,z` coordinates)*
 - the facing direction of the turtle *(`x,-x,z,-z`)*
