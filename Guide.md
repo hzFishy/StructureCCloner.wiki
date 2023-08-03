@@ -1,7 +1,8 @@
 # Please __see [known limitations](https://github.com/hzFishy/StructureCCloner/issues/2)__ before trying any modes
 
 ## Install
-Run in terminal `wget run https://raw.githubusercontent.com/hzFishy/StructureCCloner/main/installer.lua`
+Run in terminal `wget run https://raw.githubusercontent.com/hzFishy/StructureCCloner/main/installer.lua` to download the latest version
+
 See [releases](https://github.com/hzFishy/StructureCCloner/releases)
 
 ## Modes
