@@ -36,4 +36,4 @@ Methods:
 ### Scan
 ![](https://github.com/hzFishy/StructureCCloner/blob/159e3b3499fe4512d43245effc5c30d84a2ca29e/_wiki/assets/Discord/Discord_Scan.png)
 ### Build
-![](https://github.com/hzFishy/StructureCCloner/blob/_wiki/assets/Discord/Discord_build.png)
+![](https://github.com/hzFishy/StructureCCloner/blob/1f356654453f4503de82800716c80458976651a4/_wiki/assets/Discord/Discord_build.png)
