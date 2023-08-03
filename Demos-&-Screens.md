@@ -2,11 +2,19 @@
 
 **[Trailer](https://youtu.be/phckjnINGek)**
 
+https://github.com/hzFishy/StructureCCloner/assets/84443782/45e5901d-786b-471e-bf89-c008e81e9e9b
+
+
+
 # Global
 ![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_modes.png)
 ---
 # Modes
 ## Scan
+
+https://github.com/hzFishy/StructureCCloner/assets/84443782/4389dac6-f438-46ba-a118-0679176281e6
+
+
 ### Inputs
 ![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_scan_input.png)
 ### Submodes
@@ -19,6 +27,10 @@
 ---
 
 ## Build
+
+https://github.com/hzFishy/StructureCCloner/assets/84443782/17e24ade-ed02-4f8b-801d-2c518908fed9
+
+
 ### Select scan file to use
 Methods:
 
