@@ -18,7 +18,7 @@ More information for each modes [here](#further-knowledge-for-each-mode).
 
 
 ## Turtle usage
-The program is meant to be used with a turtle *(or multiples [when implemented](https://github.com/hzFishy/StructureCCloner/issues/3)*.
+The program is meant to be used with a turtle **with a pickaxe** *(or multiples [when implemented](https://github.com/hzFishy/StructureCCloner/issues/3)*.
 
 ---
 
