@@ -19,3 +19,4 @@ things can miss, change or be incorrect
 - ## [Config file](Config)
 ## Extra
 - ## [Dependencies](Dependencies)
+- ## [Special thanks](Special-thanks)
