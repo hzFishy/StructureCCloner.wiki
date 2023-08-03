@@ -16,7 +16,13 @@
 - **[Look at the `scan` config parameters](Config#scan)**
 
 ---
-
+## Example of a setup
+![image](https://github.com/hzFishy/StructureCCloner/assets/84443782/06bd1600-c244-4f35-ae14-9611927d5ef1)
+- `blue` the fuel chest (the small square represents the fuel chest coords that were given in the config file)
+- `red` the drop off chest (the small square represents the drop off chest coords that were given in the config file)
+- `green` the zone where the scan will be
+- `yellow` the turtle
+---
 # How to scan
 1. **See [known limitations](https://github.com/hzFishy/StructureCCloner/issues/2) ⚠️**
 1. **Do [setup](#setup)**
