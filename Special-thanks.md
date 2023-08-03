@@ -3,6 +3,7 @@ While this project is made by one man, other people indirectly contributed to th
 Special shout-out to the [Official Computer Mods Discord](https://discord.gg/minecraft-computer-mods-477910221872824320)
 
 Special thanks to:
+- squidDev (inspiration for installer)
 - hydron1trogen (DiscordHook)
 - wojbie
 - viwty
