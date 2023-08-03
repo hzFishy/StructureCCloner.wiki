@@ -53,6 +53,16 @@ The turtle scanned the following volume (`4x3x2`) (`x*y*z`)
 [Result *(pastebin)*](https://pastebin.com/YXR8YAH4) `1.06 Kb, 80l` 
 > Note: [`showIndexs`](Config#scan) was set to `false`
 
+## Small house
+
+**Screens**
+
+![Example_maison1_build_1](https://github.com/hzFishy/StructureCCloner/blob/main/_wiki/assets/Examples/Example_maison1_build_1.png)
+![Example_maison1_build_2](https://github.com/hzFishy/StructureCCloner/blob/main/_wiki/assets/Examples/Example_maison1_build_2.png)
+
+[Result *(pastebin)*](https://pastebin.com/CR0xTeSd) `4.72 Kb, 322l` 
+> Note: [`showIndexs`](Config#scan) was set to `false`
+
 ---
 
 # Scan file format
