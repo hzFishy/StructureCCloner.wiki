@@ -73,6 +73,7 @@ If you want you can receive messages from the turtle in any Discord channel usin
 ## Fuel
 The accepted fuel items are:
 - coal
+- charcoal
 
 ---
 
