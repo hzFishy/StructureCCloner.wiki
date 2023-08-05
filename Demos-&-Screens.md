@@ -8,6 +8,13 @@ https://github.com/hzFishy/StructureCCloner/assets/84443782/45e5901d-786b-471e-b
 
 # Global
 ![](https://github.com/hzFishy/StructureCCloner/blob/39cf04ec5daf97207b5ce3ba34711eea79f4ad1e/_wiki/assets/IG/Term_modes.png)
+
+# Progress
+**Progress bars In Game & inside Discord !**
+
+<img width="374" alt="image" src="https://github.com/hzFishy/StructureCCloner/assets/84443782/fc818890-9cf7-4c89-8af4-01f45f21c777">
+<img width="504" alt="image" src="https://github.com/hzFishy/StructureCCloner/assets/84443782/e419125e-af8c-4177-8561-1cdae309969f">
+
 ---
 # Modes
 ## Scan
