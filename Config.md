@@ -37,6 +37,7 @@ More customisation is planned, see the [project backlog](https://github.com/user
 | `fuelChest` | `vector` | The coordinates of the fuel chest with 1 added for the y axis *(if your chest is located at `10,4,20`, enter `10,5,20`)*| `0,0,0` |
 | `ressourceChestModem` | `vector` | The coordinates of the ressource chest modem with 1 added for the y axis (like `fuelChest`). The modem has to be on (red) and connected to a chest | `0,0,0`|
 | `ressourceChestType` | `string` *(The `id` of the block, e.g: `minecraft:dirt`)* | The `id` of the chest where the ressources for building are. If the type/id is incorrect the turtle will not be able to get anything | `minecraft:chest` |
+| `replace_patterns` | `table` *(Format: `{<blockToReplace>, <newBlock>}`)* | Write here all the blocks you want to replace with another. For e.g: if you want to replace dirt with cobblestione, add a new line `{"minecraft:dirt","minecraft:cobblestone"}`| `{}` |
 
 # Dependencies
 ## DiscordHook
