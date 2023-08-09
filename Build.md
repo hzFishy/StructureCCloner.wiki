@@ -1,3 +1,11 @@
+# Submodes
+## Building methods
+| Default | Override* | ? |
+| --- | --- | --- |
+| Do nothing special, can be stuck if there is blocks inside the build volume/zone | Destroy blocks on the way if needed | ? |
+
+**[Not implemented yet](https://github.com/users/hzFishy/projects/8/views/1?pane=issue&itemId=33329007)*
+
 # Setup
 **Before going any further you must have followed the [global setup](Guide#global-setup)**
 > Extra note: You can enable `DiscordHook` so you will be notified of what is happening in game inside Discord ! [See config](Config#discordhook)
