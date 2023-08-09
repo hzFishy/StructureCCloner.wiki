@@ -28,7 +28,7 @@ More customisation is planned, see the [project backlog](https://github.com/user
 | `dropoff` | `boolean` | Define if the turtle has to empty the block slots if all slots are taken (when inventory full) | `false` |
 | `dropoffChest` | `vector` | Required if `dropoff` is true. The coordinates of the dropoff chest with 1 added for the y axis (like `fuelChest`). | `0,0,0`|
 | `replace_patterns` | `table` *(Format: `{<blockToReplace>, <newBlock>}`)* | Write here all the blocks you want to replace with another. For e.g: if you want to replace dirt with cobblestione, add a new line `{"minecraft:dirt","minecraft:cobblestone"}`| `{}` |
-| `ignore_blocks` | `table` | A list of blocks ids, all the blocks inside will be counted as an air block if scanned. `ignore_blocks` bypasses `replace_patterns` | `{}` |
+| `ignored_blocks` | `table` | A list of blocks ids, all the blocks inside will be counted as an air block if scanned. `ignored_blocks` bypasses `replace_patterns` | `{}` |
 
 
 # Build
@@ -39,6 +39,8 @@ More customisation is planned, see the [project backlog](https://github.com/user
 | `ressourceChestModem` | `vector` | The coordinates of the ressource chest modem with 1 added for the y axis (like `fuelChest`). The modem has to be on (red) and connected to a chest | `0,0,0`|
 | `ressourceChestType` | `string` *(The `id` of the block, e.g: `minecraft:dirt`)* | The `id` of the chest where the ressources for building are. If the type/id is incorrect the turtle will not be able to get anything | `minecraft:chest` |
 | `replace_patterns` | `table` *(Format: `{<blockToReplace>, <newBlock>}`)* | Write here all the blocks you want to replace with another. For e.g: if you want to replace dirt with cobblestione, add a new line `{"minecraft:dirt","minecraft:cobblestone"}`| `{}` |
+| `ignored_blocks` | `table` | A list of blocks ids, all the blocks inside will be counted as an air block if scanned. `ignored_blocks` bypasses `replace_patterns` | `{}` |
+
 
 # Dependencies
 ## DiscordHook
