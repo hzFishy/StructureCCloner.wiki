@@ -1,5 +1,3 @@
-![Logo image](https://github.com/hzFishy/StructureCCloner/blob/6ae06dab1e9a1fa4f2170b7409055dafa299011d/_wiki/assets/BaseLogo_small.png)
----
 ```json
 The wiki is under construction,
 things can miss, change or be incorrect
