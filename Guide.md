@@ -20,8 +20,8 @@ See [releases](https://github.com/hzFishy/StructureCCloner/releases) for changel
 More information for each modes [here](#further-knowledge-for-each-mode).
 
 
-## Turtle usage
-The program is meant to be used with a turtle **with a pickaxe** *(or multiples [when implemented](https://github.com/hzFishy/StructureCCloner/issues/3)*.
+## Turtle
+The program is meant to be used with a **advanced** turtle **with a pickaxe** *(or multiples [when implemented](https://github.com/hzFishy/StructureCCloner/issues/3)*.
 
 ---
 
